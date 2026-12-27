@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "methodology_version": "1.1-frozen",
+  "pre_registration_status": "LOCKED_BEFORE_OUTCOME_EXECUTION",
+  "primary_scope": "BANKS_ONLY",
+  "primary_window": {
+    "label": "PRIMARY_22M_LAG1",
+    "start_month": "2024-07",
+    "end_month": "2026-04",
+    "expected_target_months": 22,
+    "pub_lag_months": 1,
+    "history_window_months": 6,
+    "k_capacity": 5,
+    "benchmark_method": "VOL_WEIGHTED_TD",
+    "precision_mode": "NATIVE",
+    "stability_halves": {
+      "H1": ["2024-07", "2025-05"],
+      "H2": ["2025-06", "2026-04"]
+    }
+  },
+  "strategies": {
+    "S1": "VOLUME_AT_CUTOFF",
+    "S2": "TD_RATE_AT_CUTOFF",
+    "S3": "EST_TD_BURDEN_AT_CUTOFF",
+    "S4": "EXCESS_TD_BURDEN_AT_CUTOFF_PRINCIPAL_BASELINE",
+    "S5": "ROLLING_3M_EXCESS_TD_BURDEN",
+    "S6": "PERSISTENCE_6M_ABOVE_BENCHMARK"
+  },
+  "principal_baseline": "S4",
+  "simple_control": "S1",
+  "tie_breaks": {
+    "S1_to_S5": ["primary_score_desc", "excess_td_at_cutoff_desc", "td_burden_at_cutoff_desc", "volume_at_cutoff_desc", "member_id_asc"],
+    "S6": ["persistence_count_6m_desc", "mean_6m_td_gap_desc", "member_id_asc"]
+  },
+  "eligibility_rule": {
+    "description": "Member must satisfy run population scope at each month and have 6 consecutive calendar months [t-lag-5, ..., t-lag] of valid observed Remitter records strictly at cutoff.",
+    "future_membership_filter": false,
+    "backfill_unobservable_slots": false,
+    "missing_outcome_treatment": "REMAIN_UNOBSERVABLE_NULL_NEVER_ZERO"
+  },
+  "primary_metric": "observed_excess_td_coverage",
+  "reference_baselines": ["HINDSIGHT_GLOBAL", "HINDSIGHT_ELIGIBLE", "RANDOM_REF"],
+  "rounding_rules": {
+    "common_precision_sa5_decimal_places_fraction": 4,
+    "rounding_mode": "ROUND_HALF_UP",
+    "median_even_n_rule": "ARITHMETIC_MEAN_OF_TWO_MIDDLE_VALUES"
+  },
+  "sensitivity_runs": [
+    {"run_label": "SA1_K3", "population_scope": "BANKS_ONLY", "benchmark_method": "VOL_WEIGHTED_TD", "pub_lag_months": 1, "k_capacity": 3, "precision_mode": "NATIVE", "start_month": "2024-07", "end_month": "2026-04", "expected_target_months": 22},
+    {"run_label": "SA1_K10", "population_scope": "BANKS_ONLY", "benchmark_method": "VOL_WEIGHTED_TD", "pub_lag_months": 1, "k_capacity": 10, "precision_mode": "NATIVE", "start_month": "2024-07", "end_month": "2026-04", "expected_target_months": 22},
+    {"run_label": "SA2_ALL_MEMBERS", "population_scope": "ALL_MEMBERS", "benchmark_method": "VOL_WEIGHTED_TD", "pub_lag_months": 1, "k_capacity": 5, "precision_mode": "NATIVE", "start_month": "2024-07", "end_month": "2026-04", "expected_target_months": 22},
+    {"run_label": "SA3_LAG2_PAIRED_21M", "population_scope": "BANKS_ONLY", "benchmark_method": "VOL_WEIGHTED_TD", "pub_lag_months": 2, "k_capacity": 5, "precision_mode": "NATIVE", "start_month": "2024-08", "end_month": "2026-04", "expected_target_months": 21},
+    {"run_label": "SA3_LAG2_JUN2026_STANDALONE", "population_scope": "BANKS_ONLY", "benchmark_method": "VOL_WEIGHTED_TD", "pub_lag_months": 2, "k_capacity": 5, "precision_mode": "NATIVE", "start_month": "2026-06", "end_month": "2026-06", "expected_target_months": 1},
+    {"run_label": "SA4_MEDIAN_BENCH", "population_scope": "BANKS_ONLY", "benchmark_method": "MEDIAN_TD", "pub_lag_months": 1, "k_capacity": 5, "precision_mode": "NATIVE", "start_month": "2024-07", "end_month": "2026-04", "expected_target_months": 22},
+    {"run_label": "SA5_ROUND_2DP_PCT", "population_scope": "BANKS_ONLY", "benchmark_method": "VOL_WEIGHTED_TD", "pub_lag_months": 1, "k_capacity": 5, "precision_mode": "ROUND_2DP_PCT", "start_month": "2024-07", "end_month": "2026-04", "expected_target_months": 22}
+  ]
+}

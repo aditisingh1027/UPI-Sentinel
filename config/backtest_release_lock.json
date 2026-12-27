@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "lock_type": "RETROSPECTIVE_RELEASE_INTEGRITY_LOCK",
+  "locked_date": "2026-12-26",
+  "lock_note": "Retrospective integrity lock over final Task 022B remediated config and code. Does NOT claim newly created hashes prove historical prospective pre-registration.",
+  "pinned_sha256": {
+    "backtest_config": "8597ABF07F0A4DD24A1AB51242866C9E1A204BBA5D6B3AA60D826428A6454C3E",
+    "backtest_py": "76261514DD5ACF19E79F6FA55AF3957FC4B7138778569B401E0874FF672F9C56",
+    "run_backtest_py": "AEB69ADE19F01B85E072FC540FCC8E54E704CA67D56BE22820F2FA4AC73F0902"
+  }
+}

@@ -1,0 +1,781 @@
+{
+  "schema_version": "1.0",
+  "description": "Machine-readable per-period/per-column percentage & schema policy replacing prose keyword matching (Task 015B B3). Leaves docs/ACQUISITION_MANIFEST.json unmodified.",
+  "period_policies": {
+    "2024-01": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2024-02": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2024-03": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2024-04": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2024-05": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2024-06": {
+      "source_pct_convention": "MIXED_REQUIRES_CELL_AUDIT",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        }
+      }
+    },
+    "2024-07": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2024-08": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2024-09": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2024-10": {
+      "source_pct_convention": "MIXED_REQUIRES_CELL_AUDIT",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        }
+      }
+    },
+    "2024-11": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2024-12": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2025-01": {
+      "source_pct_convention": "EXCEL_DECIMAL_FLOAT_0_1",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "bd_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "td_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "debit_rev_success_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        }
+      }
+    },
+    "2025-02": {
+      "source_pct_convention": "EXCEL_DECIMAL_FLOAT_0_1",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "bd_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "td_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "debit_rev_success_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        }
+      }
+    },
+    "2025-03": {
+      "source_pct_convention": "EXCEL_DECIMAL_FLOAT_0_1",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "bd_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "td_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "debit_rev_success_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        }
+      }
+    },
+    "2025-04": {
+      "source_pct_convention": "EXCEL_DECIMAL_FLOAT_0_1",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "bd_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "td_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "debit_rev_success_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        }
+      }
+    },
+    "2025-05": {
+      "source_pct_convention": "EXCEL_DECIMAL_FLOAT_0_1",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "bd_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "td_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "debit_rev_success_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        }
+      }
+    },
+    "2025-06": {
+      "source_pct_convention": "EXCEL_DECIMAL_FLOAT_0_1",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "bd_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "td_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "debit_rev_success_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        }
+      }
+    },
+    "2025-07": {
+      "source_pct_convention": "EXCEL_DECIMAL_FLOAT_0_1",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "bd_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "td_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        },
+        "debit_rev_success_pct": {
+          "format": "EXCEL_DECIMAL_FLOAT_0_1",
+          "allow_scientific_notation": true
+        }
+      }
+    },
+    "2025-08": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2025-09": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2025-10": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2025-11": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2025-12": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2026-01": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2026-02": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2026-03": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2026-04": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2026-06": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2026-07": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2026-08": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": false,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2026-10": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": true,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "udir_auto_update_sr_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "udir_refund_sr_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    },
+    "2026-11": {
+      "source_pct_convention": "TEXT_PCT_STRING_0_100",
+      "has_udir_columns": true,
+      "expected_row_count": 50,
+      "columns": {
+        "approved_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "bd_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "td_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "debit_rev_success_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "udir_auto_update_sr_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        },
+        "udir_refund_sr_pct": {
+          "format": "TEXT_PCT_STRING_0_100",
+          "allow_scientific_notation": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "methodology_version": "1.1-frozen",
+  "description": "TEMPLATE ONLY \u2014 Replace with your local private baseline_registry.json generated from your own acquired source manifest.",
+  "expected_counts": {
+    "approved_files": 0,
+    "expected_source_periods": [
+      "YYYY-MM"
+    ],
+    "missing_source_months": [],
+    "expected_calendar_months": 0,
+    "expected_source_rows": 0,
+    "expected_verified_bank_legal_rows": 0,
+    "expected_verified_non_bank_legal_rows": 0,
+    "expected_fact_all_members": 0,
+    "expected_fact_banks_only": 0,
+    "expected_excluded_all_scopes": 0
+  },
+  "approved_exclusion_rule_counts": {
+    "POST_AMALGAMATION_LEGACY_LABEL": 0,
+    "UNRESOLVED_REPORTING_LABEL": 0
+  },
+  "pinned_config_sha256": {
+    "acquisition_manifest": "REPLACE_WITH_LOCAL_SHA256",
+    "transform_exceptions": "REPLACE_WITH_LOCAL_SHA256",
+    "transform_policy": "REPLACE_WITH_LOCAL_SHA256",
+    "identity_config_private": "REPLACE_WITH_LOCAL_SHA256"
+  }
+}

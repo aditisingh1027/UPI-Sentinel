@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "description": "TEMPLATE ONLY \u2014 Fictional example showing the 7-key cell-level exception schema. Real source-specific exception values are withheld from the public release.",
+  "exceptions": [
+    {
+      "decision_ref": "DEC-EXAMPLE",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "verified_period": "2099-01",
+      "worksheet_name": "Sheet1",
+      "excel_row_num": 10,
+      "canonical_field": "debit_rev_count_mn",
+      "ooxml_type": "s",
+      "exact_raw_value": "N/A_EXAMPLE",
+      "action": "SET_NULL_AUTHORIZED_EXCEPTION",
+      "issue_code": "AUTHORIZED_EXAMPLE_EXCEPTION",
+      "severity": "WARNING",
+      "rationale": "Fictional schema demonstration only."
+    }
+  ]
+}

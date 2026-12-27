@@ -1,0 +1,87 @@
+# UPI Sentinel — .gitignore
+# Phase 1.1: Expanded Data Governance & Publication Safety
+
+# 1. Raw, intermediate & processed NPCI data (EXCLUDED until redistribution terms verified)
+data/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.pdf
+data/**/*.htm
+data/**/*.html
+
+# 2. Data-containing Power BI files, working projects, caches & exports
+*.pbix
+*.pbit
+*.pbids
+*.pbip
+*.abf
+dashboard/*.Report/
+dashboard/*.SemanticModel/
+dashboard/*backup*/
+exports/
+outputs/data/
+
+# 3. Database dumps, backups & local DB files (keep schema DDL in sql/ tracked!)
+dumps/
+*.dump
+*.bak
+*.sql.gz
+*.sql.zip
+*_dump.sql
+*_export.sql
+*_data.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# 4. NPCI-derived test fixtures (only synthetic, independently constructed fixtures allowed!)
+tests/fixtures/npci_*
+tests/fixtures/*_real.*
+tests/fixtures/*_raw.*
+
+# 5. Credentials, secrets & local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets/
+credentials.json
+
+# 6. Local model/data caches & temporary artifacts
+.cache/
+cache/
+*.pkl
+*.pickle
+*.joblib
+*.hdf5
+*.h5
+scratch/
+tmp/
+*.tmp
+*.log
+
+# 7. Python environments & tool caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# 8. IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

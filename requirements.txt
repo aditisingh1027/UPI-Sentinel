@@ -1,0 +1,10 @@
+# UPI Sentinel — Phase 2 Python Dependencies
+# Free, open-source packages only. SciPy is intentionally deferred (optional).
+# Installed strictly inside project virtual environment (.venv).
+
+pandas>=2.2,<3.0
+numpy>=2.0,<3.0
+openpyxl>=3.1,<4.0
+sqlalchemy>=2.0,<3.0
+mysql-connector-python>=9.0,<10.0
+pytest>=8.0,<10.0
